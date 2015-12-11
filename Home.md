@@ -32,4 +32,4 @@
 - 技术🐶团 @OPtech
 - 观察🐶团 @OPobs
 
-### 🔧箱
+### [🔧箱](https://github.com/OctoPuppy/Octodog/wiki/%F0%9F%94%A7%E7%AE%B1)
