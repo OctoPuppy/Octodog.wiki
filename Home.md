@@ -31,7 +31,7 @@
 
 ### 🐶仔队
 
-- 技术🐶团 @OPtech
-- 观察🐶团 @OPobs
+- 技术🐶团 @[OPtech](https://github.com/orgs/OctoPuppy/teams/optech)
+- 观察🐶团 @[OPobs](https://github.com/orgs/OctoPuppy/teams/opobs)
 
 ### [🔧箱](https://github.com/OctoPuppy/Octodog/wiki/%F0%9F%94%A7%E7%AE%B1)
