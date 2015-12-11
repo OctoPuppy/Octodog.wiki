@@ -27,6 +27,8 @@
 
 ### 最新🐙🐶版本展示
 
+[OctoPuppy](http://projboard.sinaapp.com/#)
+
 ### 🐶仔队
 
 - 技术🐶团 @OPtech
