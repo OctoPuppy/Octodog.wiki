@@ -26,8 +26,9 @@
 - [ ] 10w 测试+优化
 
 ### 最新🐙🐶版本展示
-[OctoPuppy2](http://2.projboard.sinaapp.com/)
-[OctoPuppy1](http://projboard.sinaapp.com/#)
+
+* [OctoPuppy2](http://2.projboard.sinaapp.com/)
+* [OctoPuppy1](http://projboard.sinaapp.com/#)
 
 ### 🐶仔队
 
