@@ -33,7 +33,7 @@
 
 ### 🐙🐶版本迭代
 
-* [OctoPuppy1](http://projboard.sinaapp.com/#)
+* [OctoPuppy](http://projboard.sinaapp.com/#)
 
 ### 🐶仔队
 
