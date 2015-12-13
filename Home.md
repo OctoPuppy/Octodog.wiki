@@ -1,4 +1,4 @@
- <img src="https://cloud.githubusercontent.com/assets/13810631/11613693/2d73259c-9c65-11e5-99d8-7a378798a62b.jpg" width="4%" height="4%"> 欢迎访问 OctoPuppy／章鱼狗 中文wiki页面
+ <img src="https://cloud.githubusercontent.com/assets/13810631/11613693/2d73259c-9c65-11e5-99d8-7a378798a62b.jpg" width="4%" height="4%"> 欢迎访问 OctoPuppy／章鱼狗
 
 ### 什么是🐙🐶？
 
@@ -33,7 +33,6 @@
 
 ### 🐙🐶版本迭代
 
-* [OctoPuppy2](http://2.projboard.sinaapp.com/)
 * [OctoPuppy1](http://projboard.sinaapp.com/#)
 
 ### 🐶仔队
