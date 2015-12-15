@@ -30,6 +30,10 @@
     - [x] 网站访问数（取消，流量不是最重要的，看star和fork）
     - [ ] 测试反馈
 - [ ] 10w 测试+优化
+    - [ ] go animate 项目介绍
+    - [ ] quicktime player录制项目屏幕展示
+    - [ ] adobe premiere视频剪辑（[ae素材库](http://www.lookae.com/)）
+    - [ ] aegsub如需加字幕
 
 ### 🐙🐶版本迭代
 
