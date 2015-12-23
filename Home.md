@@ -19,16 +19,16 @@
     - [x] 框架
     - [x] 能完成的功能点: 项目基本信息展示+留言板
     - [x] 测试反馈
-- [ ] 9w 添加功能
-    - [ ] 日报（web工具箱链接）
+- [ ] 9w~10w 添加功能
+    - [x] 日报（web工具箱链接）
     - [x] 各项目进展
     - [x] 项目介绍页面植入star和fork功能，点击后另开标签打开项目仓库
     - [ ] 各项目成员contribution比例
-    - [ ] 各项目得分
-    - [ ] 各项目排名
+    - [x] 各项目三维得分列表
+    - [x] 各项目排名
     - [ ] Disqus 小组分页显示不同留言内容
     - [x] 网站访问数（取消，流量不是最重要的，看star和fork）
-    - [ ] 测试反馈
+    - [x] 测试反馈
 - [ ] 10w 测试+优化
     - [ ] go animate 项目介绍
     - [ ] quicktime player录制项目屏幕展示
@@ -37,6 +37,7 @@
 
 ### 🐙🐶版本迭代
 
+* [OctoPuppy](http://3.octodog.sinaapp.com/) (最新版本)
 * [OctoPuppy](http://4.projboard.sinaapp.com/) (数据未更新)
 * [OctoPuppy](http://3.projboard.sinaapp.com/) (已崩)
 
