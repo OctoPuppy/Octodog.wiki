@@ -1,4 +1,4 @@
- <img src="https://cloud.githubusercontent.com/assets/13810631/11613693/2d73259c-9c65-11e5-99d8-7a378798a62b.jpg" width="4%" height="4%"> 欢迎访问 OctoPuppy／章鱼狗
+ <img src="http://7xpew2.com1.z0.glb.clouddn.com/favicon.png" width="4%" height="4%"> 欢迎访问 OctoPuppy／章鱼狗
 
 ### 什么是🐙🐶？
 
@@ -8,38 +8,38 @@
 
 ### 🐙🐶会什么？
 
-1. 一键查看各组／各成员项目进展
-2. 芝麻星分值计算开源，团队／个人“KPI”可视化
-3. 当天精简日报输出
-    - 第一期🐶报[🐙🐶🔧箱](https://github.com/OctoPuppy/Octodog/wiki/%F0%9F%94%A7%E7%AE%B1)
-4. 各团队工具箱曝光
+1. 嗅：各组／各成员项目进展，并告诉主人
+2. 算：芝麻星分值计算开源，团队／个人“KPI”可视化
+3. 挖：其它项目核心技术
+4. 曝：各团队开发工具大曝光
 
 ### 🐙🐶开发进度
 - [x] 8w 网站基本成型
     - [x] 框架
     - [x] 能完成的功能点: 项目基本信息展示+留言板
     - [x] 测试反馈
-- [ ] 9w~10w 添加功能
-    - [x] 日报（web工具箱链接）
+- [x] 9w-10w 添加功能
+    - [x] 日报(web工具箱)
     - [x] 各项目进展
     - [x] 项目介绍页面植入star和fork功能，点击后另开标签打开项目仓库
-    - [ ] 各项目成员contribution比例
+    - [x] 各项目成员主要技术点分析
     - [x] 各项目三维得分列表
     - [x] 各项目排名
-    - [ ] Disqus 小组分页显示不同留言内容
-    - [x] 网站访问数（取消，流量不是最重要的，看star和fork）
+    - [x] Disqus 小组分页显示不同留言内容
+    - ~~网站访问数~~ (取消)
     - [x] 测试反馈
-- [ ] 10w 测试+优化
-    - [ ] go animate 项目介绍
-    - [ ] quicktime player录制项目屏幕展示
-    - [ ] adobe premiere视频剪辑（[ae素材库](http://www.lookae.com/)）
-    - [ ] aegsub如需加字幕
+- [x] 10w 测试+优化+展示
+    - [x] ~~go animate 项目介绍~~ (取消, 改用keynote)
+    - [x] quicktime player录制项目屏幕展示
+    - [x] adobe premiere视频剪辑（[ae素材库](http://www.lookae.com/)）
+    - [x] ps for logo
 
 ### 🐙🐶版本迭代
 
-* [OctoPuppy](http://3.octodog.sinaapp.com/) (最新版本)
-* [OctoPuppy](http://4.projboard.sinaapp.com/) (数据未更新)
-* [OctoPuppy](http://3.projboard.sinaapp.com/) (已崩)
+* [OctoPuppy4](http://2.octodog.sinaapp.com/) (最新版本)
+* [OctoPuppy3](http://3.octodog.sinaapp.com/) (有bug)
+* [OctoPuppy2](http://4.projboard.sinaapp.com/) (数据未更新)
+* [OctoPuppy1](http://3.projboard.sinaapp.com/) (已崩)
 
 ### 🐶仔队
 
